@@ -1,9 +1,9 @@
 <div align="center">
 <h1 align="center">Hola, soy Angélica Cuadros Farelo 👋</h1>
 </div>                       
-<img width="1584" height="396" alt="White and Neutral Simple Handwritten Personal LinkedIn Banner (2)" src="https://github.com/user-attachments/assets/a4d64330-f7af-4cbe-8352-823848cc2a8d" />
+<img width="1584" height="396" alt="White and Neutral Simple Handwritten Personal LinkedIn Banner (4)" src="https://github.com/user-attachments/assets/9d2d2a92-60d5-4125-9e22-2f77dfb414a5" />
 
--------
+_____
 <h2>Sobre mi</h2> 
 <div align="center">
 <p align="center"> 💻 Desarrollador web Jr. con experiencia en proyectos prácticos académicos y personales con conocimientos en tecnologías como React, HTML/CSS Y JavaScript.</p>
